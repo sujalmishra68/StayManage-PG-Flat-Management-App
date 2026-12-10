@@ -1,0 +1,23 @@
+{
+  "name": "staymanage",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "overrides": {
+    "deepmerge-ts": "^8.0.2",
+    "effect": "^3.22.1",
+    "jsdom": "26.1.0"
+  },
+  "scripts": {
+    "dev:backend": "npm run dev --workspace @staymanage/backend",
+    "dev:frontend": "npm run dev --workspace @staymanage/frontend",
+    "test:backend": "npm run test --workspace @staymanage/backend",
+    "test:frontend": "npm run test --workspace @staymanage/frontend",
+    "test": "npm run test:backend && npm run test:frontend",
+    "build:backend": "npm run build --workspace @staymanage/backend",
+    "build:frontend": "npm run build --workspace @staymanage/frontend",
+    "build": "npm run build:backend && npm run build:frontend"
+  }
+}
